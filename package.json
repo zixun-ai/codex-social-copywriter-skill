@@ -1,0 +1,36 @@
+{
+  "name": "codex-social-copywriter-skill",
+  "version": "0.1.0",
+  "description": "A Codex skill for writing and adapting evidence-based copy across social platforms.",
+  "license": "MIT",
+  "author": "Zixun",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zixun-ai/codex-social-copywriter-skill.git"
+  },
+  "homepage": "https://github.com/zixun-ai/codex-social-copywriter-skill#readme",
+  "bugs": {
+    "url": "https://github.com/zixun-ai/codex-social-copywriter-skill/issues"
+  },
+  "bin": {
+    "codex-social-copywriter-skill": "scripts/install.js"
+  },
+  "files": [
+    "social-copywriter",
+    "scripts/install.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex",
+    "skill",
+    "copywriting",
+    "social-media",
+    "xiaohongshu",
+    "linkedin",
+    "content"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

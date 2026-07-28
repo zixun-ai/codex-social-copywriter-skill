@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social Copywriter"
+  short_description: "Write evidence-based copy for every major social platform"
+  default_prompt: "Use $social-copywriter to turn my material into platform-ready social copy."
