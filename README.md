@@ -30,6 +30,16 @@ This installs the skill into:
 
 Restart Codex after installation.
 
+### Claude Code
+
+The skill also works in Claude Code. Install it into your Claude Code skills folder:
+
+```bash
+npx --yes github:zixun-ai/codex-social-copywriter-skill --skills-dir ~/.claude/skills
+```
+
+Restart Claude Code, then ask for it by name, for example "Use the social-copywriter skill to ...".
+
 ## Usage
 
 Write a post from source material:
