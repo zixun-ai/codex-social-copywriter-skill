@@ -89,14 +89,22 @@ function main() {
   }
 
   fs.mkdirSync(skillsDir, { recursive: true });
+  const replaced = fs.existsSync(destination);
   fs.rmSync(destination, { recursive: true, force: true });
   copyDirectory(source, destination);
 
-  console.log("Installed social-copywriter skill.");
+  const forClaude = destination.split(path.sep).includes(".claude");
+
+  console.log(`${replaced ? "Updated" : "Installed"} social-copywriter skill.`);
   console.log(`Location: ${destination}`);
   console.log("");
-  console.log("Restart Codex, then run:");
-  console.log("  Use $social-copywriter to write a Xiaohongshu post from these notes: ...");
+  if (forClaude) {
+    console.log("Restart Claude Code, then ask:");
+    console.log("  Use the social-copywriter skill to write a Xiaohongshu post from these notes: ...");
+  } else {
+    console.log("Restart Codex, then run:");
+    console.log("  Use $social-copywriter to write a Xiaohongshu post from these notes: ...");
+  }
 }
 
 try {
